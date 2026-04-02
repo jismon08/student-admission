@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Coimbatore Colleges</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 style="text-align:center;">Colleges in Coimbatore</h1>
+
+<div class="college-container">
+
+<div class="college-card">
+  <img src="https://images.unsplash.com/photo-1607237138185-eedd9c632b0b">
+  <h3>PSG College of Technology</h3>
+  <p>Top engineering college in Tamil Nadu</p>
+  <button onclick="applyCollege('PSG College of Technology')">Apply</button>
+</div>
+
+<div class="college-card">
+  <img src="https://images.unsplash.com/photo-1562774053-701939374585">
+  <h3>Amrita Vishwa Vidyapeetham</h3>
+  <p>Highly ranked private university</p>
+  <button onclick="applyCollege('Amrita Vishwa Vidyapeetham')">Apply</button>
+</div>
+
+<div class="college-card">
+  <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644">
+  <h3>Kumaraguru College of Technology</h3>
+  <p>Known for innovation & campus life</p>
+  <button onclick="applyCollege('Kumaraguru College of Technology')">Apply</button>
+</div>
+
+</div>
+
+<script>
+function applyCollege(college){
+  localStorage.setItem("selectedCollege", college);
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

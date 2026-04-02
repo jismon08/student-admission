@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bangalore Colleges</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 style="text-align:center;">Colleges in Bangalore</h1>
+
+<div class="college-container">
+
+<div class="college-card">
+  <img src="https://tse3.mm.bing.net/th/id/OIP.aVnRzbXKOmfDc7AePGetwgHaF7?pid=Api&P=0&h=180">
+  <h3>IISc Bangalore</h3>
+  <p>Top research institute in India</p>
+  <button onclick="applyCollege('IISc Bangalore')">Apply</button>
+</div>
+
+<div class="college-card">
+  <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc">
+  <h3>RV College of Engineering</h3>
+  <p>Top private engineering college</p>
+  <button onclick="applyCollege('RV College of Engineering')">Apply</button>
+</div>
+
+<div class="college-card">
+  <img src="https://tse2.mm.bing.net/th/id/OIP.7620h4AonFgOEC2Q8YFqEgHaDv?pid=Api&P=0&h=180">
+  <h3>PES University</h3>
+  <p>Known for placements & tech</p>
+  <button onclick="applyCollege('PES University')">Apply</button>
+</div>
+
+<div class="college-card">
+  <img src="https://tse2.mm.bing.net/th/id/OIP.mpTmjzOotXDKkrx9WXwKhAHaE8?pid=Api&P=0&h=180">
+  <h3>Christ University</h3>
+  <p>Known for placements & tech</p>
+  <button onclick="applyCollege('Christ University')">Apply</button>
+</div>
+</div>
+
+<script>
+function applyCollege(college){
+  localStorage.setItem("selectedCollege", college);
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

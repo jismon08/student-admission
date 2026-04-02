@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Colleges</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 id="cityName" style="text-align:center;"></h1>
+
+<div class="college-container" id="collegeContainer"></div>
+
+<script>
+
+// College Data
+const data = {
+  mangalore: [
+    {name:"NITK Surathkal", img:"https://images.unsplash.com/photo-1562774053-701939374585"},
+    {name:"St Aloysius College", img:"https://images.unsplash.com/photo-1581091215367-59ab6b3c4b7c"}
+  ],
+  bangalore: [
+    {name:"IISc Bangalore", img:"https://images.unsplash.com/photo-1581091215367-59ab6b3c4b7c"},
+    {name:"RV College", img:"https://images.unsplash.com/photo-1523240795612-9a054b0db644"}
+  ],
+  coimbatore: [
+    {name:"PSG Tech", img:"https://images.unsplash.com/photo-1571260899304-425eee4c7efc"}
+  ],
+  mysore: [
+    {name:"University of Mysore", img:"https://images.unsplash.com/photo-1523050854058-8df90110c9f1"}
+  ],
+  chennai: [
+    {name:"IIT Madras", img:"https://images.unsplash.com/photo-1581093458791-9d2b2d9f9c3d"}
+  ]
+};
+
+// Get city from URL
+const params = new URLSearchParams(window.location.search);
+const city = params.get("city");
+
+document.getElementById("cityName").innerText = "Colleges in " + city.toUpperCase();
+
+const container = document.getElementById("collegeContainer");
+
+data[city].forEach(college => {
+  const div = document.createElement("div");
+  div.className = "college-card";
+
+  div.innerHTML = `
+    <img src="${college.img}">
+    <h3>${college.name}</h3>
+    <button onclick="applyCollege('${college.name}')">Apply</button>
+  `;
+
+  container.appendChild(div);
+});
+
+// Store and redirect
+function applyCollege(name){
+  localStorage.setItem("college", name);
+  window.location.href = "index.html";
+}
+
+</script>
+
+</body>
+</html>

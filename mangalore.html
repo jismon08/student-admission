@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mangalore Colleges</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 style="text-align:center;">Colleges in Mangalore</h1>
+
+<div class="college-container">
+
+<div class="college-card">
+  <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc">
+  <h3>NITK Surathkal</h3>
+  <p>Top National Institute of Technology</p>
+  <button onclick="applyCollege('NITK Surathkal')">Apply</button>
+</div>
+
+<div class="college-card">
+  <img src="https://images.unsplash.com/photo-1581093588401-22f4c5c5a1f3">
+  <h3>Manipal Institute of Technology</h3>
+  <p>Famous for engineering & global exposure</p>
+  <button onclick="applyCollege('MIT Manipal')">Apply</button>
+</div>
+
+<div class="college-card">
+  <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644">
+  <h3>St. Aloysius College</h3>
+  <p>Top arts & science college</p>
+  <button onclick="applyCollege('St Aloysius College')">Apply</button>
+</div>
+
+</div>
+
+<script>
+function applyCollege(college){
+  localStorage.setItem("selectedCollege", college);
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

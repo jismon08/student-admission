@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chennai Colleges</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 style="text-align:center;">Colleges in Chennai</h1>
+
+<div class="college-container">
+
+<div class="college-card">
+  <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b">
+  <h3>IIT Madras</h3>
+  <p>India’s top engineering institute</p>
+  <button onclick="applyCollege('IIT Madras')">Apply</button>
+</div>
+
+<div class="college-card">
+  <img src="https://images.unsplash.com/photo-1576495199011-eb94736d05d6">
+  <h3>Anna University</h3>
+  <p>Premier state university</p>
+  <button onclick="applyCollege('Anna University')">Apply</button>
+</div>
+
+<div class="college-card">
+  <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1">
+  <h3>SRM University</h3>
+  <p>Popular private university</p>
+  <button onclick="applyCollege('SRM University')">Apply</button>
+</div>
+
+</div>
+
+<script>
+function applyCollege(college){
+  localStorage.setItem("selectedCollege", college);
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

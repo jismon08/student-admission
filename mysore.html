@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mysore Colleges</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 style="text-align:center;">Colleges in Mysore</h1>
+
+<div class="college-container">
+
+<div class="college-card">
+  <img src="https://images.unsplash.com/photo-1562774053-701939374585">
+  <h3>University of Mysore</h3>
+  <p>Historic and reputed university</p>
+  <button onclick="applyCollege('University of Mysore')">Apply</button>
+</div>
+
+<div class="college-card">
+  <img src="https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0">
+  <h3>JSS Science and Technology University</h3>
+  <p>Top engineering institute</p>
+  <button onclick="applyCollege('JSS STU')">Apply</button>
+</div>
+
+<div class="college-card">
+  <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b">
+  <h3>NIE Mysore</h3>
+  <p>Well-known engineering college</p>
+  <button onclick="applyCollege('NIE Mysore')">Apply</button>
+</div>
+
+</div>
+
+<script>
+function applyCollege(college){
+  localStorage.setItem("selectedCollege", college);
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

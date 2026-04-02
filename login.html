@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Endrich Login</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+/* LOGIN PAGE BACKGROUND */
+
+.login-page{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background-image:url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b");
+background-size:cover;
+background-position:center;
+}
+
+
+/* LOGIN CARD */
+
+.login-container{
+background:white;
+padding:40px;
+width:350px;
+border-radius:12px;
+box-shadow:0 8px 25px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+.login-container h2{
+color:#2b6cff;
+margin-bottom:20px;
+}
+
+.login-container input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:8px;
+border:1px solid #ddd;
+font-size:14px;
+}
+
+.login-container input:focus{
+outline:none;
+border-color:#2b6cff;
+}
+
+.login-btn{
+width:100%;
+background:#2b6cff;
+color:white;
+border:none;
+padding:12px;
+border-radius:25px;
+font-size:16px;
+cursor:pointer;
+margin-top:10px;
+transition:0.3s;
+}
+
+.login-btn:hover{
+background:#1a4fcc;
+}
+
+.login-container p{
+margin-top:15px;
+font-size:13px;
+color:#666;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<div class="login-page">
+
+<div class="login-container">
+
+<h2><i class="fa-solid fa-graduation-cap"></i> Endrich Login</h2>
+
+<input id="username" placeholder="Username">
+
+<input id="password" type="password" placeholder="Password">
+
+<button class="login-btn" onclick="login()">Login</button>
+
+<p>Access your admission dashboard</p>
+
+</div>
+
+</div>
+
+
+<script>
+
+function login(){
+
+let username = document.getElementById("username").value;
+let password = document.getElementById("password").value;
+
+/* simple demo login */
+
+if(username === "admin" && password === "1234"){
+
+alert("Login Successful!");
+
+window.location.href = "index.html";
+
+}
+else{
+
+alert("Invalid Username or Password");
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
+```
